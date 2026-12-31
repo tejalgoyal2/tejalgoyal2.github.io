@@ -6,7 +6,7 @@ My personal blog. I write about things I build, things that break, and the quest
 
 ## What's here
 
-Posts about dev projects, AI-assisted building (vibe coding), cybersecurity adventures, and the occasional existential crisis about whether I should just open a bakery instead.
+Posts about things I build, cybersecurity adventures, and the occasional existential crisis about whether I should just open a bakery instead.
 
 Built with Jekyll + GitHub Pages. No frameworks were harmed in the making of this blog.
 

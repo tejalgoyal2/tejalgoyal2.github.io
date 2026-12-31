@@ -12,7 +12,7 @@ This blog is where I write about projects as they happen. That includes the dead
 
 ## What you'll find
 
-Posts about building in public: dev write-ups with code and context, notes on vibe coding with AI tools, and occasionally whatever else I feel like writing about. Expect cybersecurity projects, AI-assisted coding, and side project adventures.
+Posts about building in public: dev write-ups with code and context, notes on building with AI tools, and occasionally whatever else I feel like writing about. Expect cybersecurity projects, AI-assisted coding, and side project adventures.
 
 ## Projects
 

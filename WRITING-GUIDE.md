@@ -14,6 +14,10 @@ The writer has a sense of humor but doesn't force it. Jokes come from observatio
 
 There's an underlying personality: someone who overthinks things, knows they overthink things, and writes about the overthinking anyway. Someone who genuinely loves building stuff but also sometimes wonders if opening a bakery would be simpler. The humor is self-aware without being self-deprecating.
 
+Keep it plain. No fixed formula: no heading every two paragraphs, no moral at the end of a section, no showing off.
+
+Tags (the `categories` field) say what a post is about: `resume`, `web`, `mac`, `design`, `data`, `security`, `how-to`, `kindle`. Pick 1-3.
+
 ## Tone rules
 
 - **First person, always.** "I built this" not "the system was developed." Never passive voice for the writer's own actions.
