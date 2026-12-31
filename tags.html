@@ -1,0 +1,27 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+
+<div class="home-intro">
+  <h1>Tags</h1>
+  <p class="post-tags">
+    {% assign names = "" | split: "" %}
+    {% for item in site.categories %}{% assign names = names | push: item[0] %}{% endfor %}
+    {% assign names = names | sort %}
+    {% for name in names %}<a href="#{{ name }}">{{ name }}</a> {% endfor %}
+  </p>
+</div>
+
+{% for name in names %}
+<div class="posts-section-label" id="{{ name }}">{{ name }}</div>
+<ul class="post-list">
+  {% for post in site.categories[name] %}
+  <li class="post-item">
+    <div class="post-meta"><span class="post-date">{{ post.date | date: "%b %d, %Y" }}</span></div>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

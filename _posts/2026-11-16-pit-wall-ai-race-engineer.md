@@ -1,7 +1,7 @@
 ---
 title: "I Built an AI Race Engineer So I Could Argue With F1 Pit Calls"
 date: 2026-11-16
-categories: [project, dev]
+categories: [data, web]
 ---
 
 Every Formula 1 fan is a race strategist for about ninety minutes on a Sunday. You watch a team leave their driver out on tyres that are clearly finished, you say "box him, *box him*" at a screen that cannot hear you, and then you're either a genius or you never mention it again.

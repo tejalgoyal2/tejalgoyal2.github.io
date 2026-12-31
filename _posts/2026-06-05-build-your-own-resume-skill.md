@@ -1,7 +1,7 @@
 ---
 title: "How to Build a Resume Skill in Claude That Tailors Itself to Every Job"
 date: 2026-06-05
-categories: [dev, vibe-coding]
+categories: [resume, how-to]
 ---
 
 A few people have asked me some version of the same question: how do you make your resumes? The honest answer is that I do not make them one at a time anymore. I built a skill that does it, and I point it at a job description.

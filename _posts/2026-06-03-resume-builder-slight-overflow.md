@@ -1,7 +1,7 @@
 ---
 title: "My Resume Builder Thought 120% of a Page Was 'Slightly Over'"
 date: 2026-06-03
-categories: [dev, vibe-coding]
+categories: [resume]
 ---
 
 Back in April I wrote that my resume system [finally worked](/posts/2026/04/03/ai-resume-system/), and then almost immediately wrote a [second post about breaking it](/posts/2026/04/11/optimizing-ai-resume-system/) while trying to make it better. I would like to report personal growth since then. I cannot.

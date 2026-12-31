@@ -1,7 +1,7 @@
 ---
 title: "WalletRIP Had a Security Problem. I Didn't Fix It. Here's the Full Story."
 date: 2026-05-20
-categories: [dev, security, project]
+categories: [security, web]
 ---
 
 In early 2025, a vulnerability in Next.js middleware was publicly disclosed that allowed attackers to bypass authentication entirely — regardless of what your auth logic said. You'd check for a valid session, it would pass, and a crafted request could skip the whole check. [CVE-2025-29927](https://www.picussecurity.com/resource/blog/cve-2025-29927-nextjs-middleware-bypass-vulnerability). It was bad, it got patched, and it was the kind of thing that makes you look at your own projects and think *"okay, what else is wrong here."*

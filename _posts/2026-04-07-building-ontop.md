@@ -1,7 +1,7 @@
 ---
 title: "Building OnTop: Three Broken APIs and One Very Clever Workaround"
 date: 2026-04-07
-categories: [dev, macos, vibe-coding]
+categories: [mac]
 ---
 
 I'm taking Anthropic's 101 course and one of the things they encourage is just *building stuff* to understand the tools. So I decided to build something I actually wanted: a utility to keep a window always on top of everything else on macOS. Terminal above Xcode. Reference doc above my editor. That kind of thing.

@@ -1,7 +1,7 @@
 ---
 title: "I Built an Interactive Attack Path Visualizer Because Spreadsheets Aren't Scary Enough"
 date: 2026-04-14
-categories: [dev, security, project]
+categories: [security, web]
 ---
 
 During my cybersecurity co-op I spent a lot of time staring at IAM configurations. Access policies, MFA enforcement gaps, privileged account sprawl, the whole identity stack. And the thing that kept bugging me wasn't any single misconfiguration — it was that nobody could *see* how they chained together.

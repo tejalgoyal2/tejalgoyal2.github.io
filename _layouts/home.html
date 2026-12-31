@@ -26,7 +26,7 @@ layout: default
     {% if post.categories.size > 0 %}
     <div class="post-tags">
       {% for cat in post.categories %}
-      <span>{{ cat }}</span>
+      <a href="{{ '/tags/' | relative_url }}#{{ cat }}">{{ cat }}</a>
       {% endfor %}
     </div>
     {% endif %}

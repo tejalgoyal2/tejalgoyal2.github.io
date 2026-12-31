@@ -16,18 +16,13 @@
 
 title: "Your Post Title Here"
 date: 2026-01-01
-categories: [dev]
+categories: [web]
 
-# ── Category reference ──
-# Pick 1-3:
-#   dev        — code, tools, engineering
-#   macos      — macOS specific
-#   vibe-coding — AI-assisted development
-#   security   — cybersecurity, IAM, IR
-#   meta       — blog updates, personal
-#   life       — non-technical
-#   github     — GitHub, git, open source
-#   project    — project showcase / launch
+# ── Tags (the field is called categories) ──
+# Pick 1-3 by what the post is about:
+#   resume, web, mac, design, data, security, how-to, kindle
+# Add a new one only if none fits.
+# Don't tag how it was built (nearly everything is vibe coded).
 #
 # ── Quick voice reminder ──
 # First person. Conversational. Honest about failures.

@@ -1,7 +1,7 @@
 ---
 title: "I Started Grading Victoria's Bus Predictions Every Night"
 date: 2026-12-01
-categories: [project, dev]
+categories: [data, web]
 ---
 
 If you take the bus, you know this relationship. The app says four minutes. You wait. It says four minutes. Then the bus vanishes from existence and you begin to question your own.

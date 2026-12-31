@@ -1,7 +1,7 @@
 ---
 title: "My Portfolio Just Sat There, So I Made It React to You"
 date: 2026-10-24
-categories: [dev, vibe-coding, project]
+categories: [design, web]
 ---
 
 In June I [wrote up the whole story](/posts/2026/06/08/portfolio-revamp-full-guide/) of building [tgoyal.me](https://tgoyal.me), and signed off with a little list: a better mobile experience, maybe an easter egg or two.

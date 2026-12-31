@@ -1,7 +1,7 @@
 ---
 title: "First Post: Setting Up This Blog with GitHub Skills"
 date: 2026-04-01
-categories: [meta, github]
+categories: [web]
 ---
 
 This is my first blog post, and it exists because I was procrastinating on something else.

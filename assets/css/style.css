@@ -244,7 +244,8 @@ img { max-width: 100%; height: auto; border-radius: 6px; }
   flex-wrap: wrap;
   gap: 0.35rem;
 }
-.post-tags span {
+.post-tags span,
+.post-tags a {
   font-family: var(--font-mono);
   font-size: 0.68rem;
   color: var(--accent);

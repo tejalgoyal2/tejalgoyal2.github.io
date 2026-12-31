@@ -1,7 +1,7 @@
 ---
 title: "I Built My Own Sudoku App Because an Ad Interrupted My Winning Streak"
 date: 2026-04-30
-categories: [vibe-coding, project, life]
+categories: [web]
 ---
 
 I play Sudoku on my commute. Every day. It's the one thing that keeps me from doom-scrolling through LinkedIn job posts or reading about whatever Ferrari did wrong this weekend. The app I was using worked fine — until it didn't.

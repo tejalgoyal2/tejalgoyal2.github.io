@@ -1,7 +1,7 @@
 ---
 title: "How I Built an AI Resume System That Actually Works"
 date: 2026-04-03
-categories: [dev, vibe-coding, project]
+categories: [resume]
 ---
 
 I apply to a lot of jobs. Like... *a lot*. And every single one wants a "tailored resume" — which, if you've ever tried doing that manually, means spending 45 minutes per application tweaking bullet points, reordering sections, and praying to whatever god handles `.docx` formatting that the margins don't implode when you open it on a different machine.

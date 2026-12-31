@@ -1,7 +1,7 @@
 ---
 title: "Build Your Own AI Resume Pipeline with Claude Skills"
 date: 2026-04-05
-categories: [dev, vibe-coding, project]
+categories: [resume, how-to]
 ---
 
 This is the companion post to [How I Built an AI Resume System That Actually Works](/posts/2026/04/03/ai-resume-system/). That one tells the story — the five versions, the failures, the 1 AM character counting. This one tells you *how to actually build it*.

@@ -1,7 +1,7 @@
 ---
 title: "The Resume System Worked. So Naturally, I Broke It Trying to Make It Better."
 date: 2026-04-11
-categories: [dev, vibe-coding]
+categories: [resume]
 ---
 
 I wrote a whole post about [building an AI resume system](/posts/2026/04/03/ai-resume-system/) that took five versions to get right. Five versions. Weeks of iteration. A companion [how-to guide](/posts/2026/04/05/build-your-own-ai-resume-pipeline/) and everything. I was *done*. The system worked. Resumes came out clean, one page, no orphan lines. I could paste a job description and have a tailored `.docx` in under a minute.

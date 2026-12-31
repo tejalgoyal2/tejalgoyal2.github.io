@@ -1,7 +1,7 @@
 ---
 title: "I Got Tired of My Apps Looking Like Every Other AI Project, So I Built a Design Language"
 date: 2026-04-29
-categories: [dev, vibe-coding, project]
+categories: [design]
 ---
 
 Every vibe-coded app looks the same. You know the one — purple-indigo gradient background, three identical feature cards in a row, a glowing orb that serves no purpose, and Poppins. Always Poppins. I'd been building functional stuff with Claude for weeks, and the *logic* was great, but every time I looked at the output I thought... *this could be anyone's*.

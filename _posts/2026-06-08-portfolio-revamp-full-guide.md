@@ -1,7 +1,7 @@
 ---
 title: "Building tgoyal.me With Claude: The Full Guide, Every Prompt Included"
 date: 2026-06-08
-categories: [dev, vibe-coding, project]
+categories: [design, web, how-to]
 ---
 
 The first time I gave Claude total creative freedom over my portfolio, it produced the most average website I have ever seen. The second time, I handed it three reference sites I genuinely love and it ignored all of them. The third attempt became [tgoyal.me](https://tgoyal.me), and the difference between the three attempts is the entire point of this post.

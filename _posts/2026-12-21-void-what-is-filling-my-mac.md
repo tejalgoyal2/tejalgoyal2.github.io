@@ -1,7 +1,7 @@
 ---
 title: "I Didn't Know What Was Filling My Mac, So I Built Void"
 date: 2026-12-21
-categories: [project, macos]
+categories: [mac]
 ---
 
 Somewhere on a lot of Macs there is a folder called `UBF8T346G9.Office`. It can be large. It looks like a cat walked across a keyboard.

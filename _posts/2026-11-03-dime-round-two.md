@@ -1,7 +1,7 @@
 ---
 title: "I Redesigned Dime Because It Looked Like a Server Log"
 date: 2026-11-03
-categories: [dev, vibe-coding, project]
+categories: [design, web]
 ---
 
 Leclerc finished second in [Austin](https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j), which for a Ferrari fan is basically a parade. Riding that high, I'd like to talk about money.

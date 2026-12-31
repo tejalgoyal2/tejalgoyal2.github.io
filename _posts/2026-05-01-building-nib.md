@@ -1,7 +1,7 @@
 ---
 title: "Nib: A Menu Bar Scratchpad, an Apple Rant, and the State of AI and Swift"
 date: 2026-05-01
-categories: [dev, macos, vibe-coding, project]
+categories: [mac]
 ---
 
 I had an itch to build something. Not for any grand reason — just that feeling where you want to make a thing and see if you can. The thing I landed on was a menu bar scratchpad for macOS. Simple premise: click an icon in your menu bar, a little window appears, you type, you close it. Your text is still there next time. That's it. I called it [Nib](https://github.com/tejalgoyal2/Nib).
