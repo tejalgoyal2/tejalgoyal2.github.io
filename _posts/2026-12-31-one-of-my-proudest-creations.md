@@ -40,7 +40,7 @@ Version seven went live a little after two on Christmas morning.
 
 A few days later I noticed that after the slash he was one still picture being dragged along the page. So he got proper drawings, one after another, where he puts the sword away himself. And at the end of them he turned to face the visitor. *Again.*
 
-Now he stays side-on the whole way through. He's 32 drawings. Twelve come from the show, which didn't have any more from the angle I needed, so the other 20 were made by taking him apart like a paper puppet and putting him back together in new poses.
+Now he stays side-on the whole way through. He's 33 drawings. Twelve come from the show, which didn't have any more from the angle I needed, so the other 21 were made by taking him apart like a paper puppet and putting him back together in new poses.
 
 The slash itself takes about half a second.
 
@@ -108,7 +108,7 @@ It's a newspaper, so it should print these.
 
 At the very bottom there's a sheet of paper where anybody can stamp a word they're grateful for. No names, three a day. It's the one part of the site that strangers get to write on, so every word goes past a filter first.
 
-My friends started testing the filter on day one. They were thorough. I won't be printing what they were grateful for, but the filter now knows about look-alike letters and invisible ones.
+My friends started testing the filter on day one. They were thorough. I won't be printing what they were grateful for, but the filter now knows about look-alike letters and invisible ones. This week a friend still got something rude past it, so now it's stricter too.
 
 ![The end of the page on dark red paper: part of the gratitude sheet, covered in rubber-stamped words, next to a big solved Rubik's cube with a Shuffle button](/assets/portfolio/last-page.webp)
 
@@ -116,13 +116,13 @@ If you have a minute and no patience for ducks, there's a [plain one-page versio
 
 ## See you next year
 
-I wanted to end the year by telling you it's finished. But the start of the slash is being redrawn today, while I write this, so by the time you visit he may be on a different number of drawings.
+I wanted to end the year by telling you it's finished. But today I sent in list number eleven. After the slash, Zenitsu looked like he was pulling his sword out and then putting it back, which is a strange thing to do when you've just cut something in half with it. Now he thumbs it loose just before he goes, and afterwards he only puts it away. That took him from 32 drawings to 33, so by the time you visit he may be on a different number.
 
 Small Demon Slayer spoiler: Zenitsu never does learn the other five moves. He goes off and invents a seventh. So I've decided this was the seventh redesign.
 
 My resolution is that after tonight, I'm not touching this website until next year.
 
-The website hasn't agreed to that. It checks this blog every night at around one in the morning. So a few hours from now, on the first of January, it's going to find this post, and the next time somebody scrolls down far enough, a small plane will fly it in.
+The website hasn't agreed to that. It checks this blog every six hours, day and night, and it's often a bit late. So late this year or early next, it's going to find this post, and the next time somebody scrolls down far enough, a small plane will fly it in.
 
 Happy New Year.
 
